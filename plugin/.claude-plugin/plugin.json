@@ -1,0 +1,8 @@
+{
+  "name": "rasat",
+  "version": "0.8.0",
+  "description": "Lets Claude see your workbench: photos taken while you dictate go with your message, Claude can take a fresh look on its own, and every question is archived with its photos and answer.",
+  "author": { "name": "Rasat contributors" },
+  "license": "MIT",
+  "keywords": ["camera", "hardware", "electronics", "vision", "dictation", "dataset"]
+}

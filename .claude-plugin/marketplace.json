@@ -1,0 +1,14 @@
+{
+  "name": "rasat",
+  "description": "Rasat: a camera on your workbench for Claude Code.",
+  "owner": {
+    "name": "Rasat contributors"
+  },
+  "plugins": [
+    {
+      "name": "rasat",
+      "source": "./plugin",
+      "description": "Lets Claude see your workbench through the Rasat app."
+    }
+  ]
+}
